@@ -1,1 +1,1 @@
-![Portfolio-project-img](https://imgur.com/d9HzPM4)
+![Portfolio-project-img](https://i.imgur.com/d9HzPM4.png)
